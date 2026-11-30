@@ -52,7 +52,7 @@
     <message>
         <location filename="../../fp.ui" line="149"/>
         <source>&amp;File</source>
-        <translation>&amp;Fails</translation>
+        <translation>&amp;Datne</translation>
     </message>
     <message>
         <location filename="../../fp.ui" line="189"/>
@@ -125,7 +125,7 @@
     <message>
         <location filename="../../fp.ui" line="471"/>
         <source>Open a file</source>
-        <translation>Atvērt failu</translation>
+        <translation>Atvērt datni</translation>
     </message>
     <message>
         <location filename="../../fp.ui" line="474"/>
@@ -422,7 +422,7 @@
     <message>
         <location filename="../../fp.ui" line="902"/>
         <source>Clear the list of recently modified files</source>
-        <translation>Notīrīt nesen mainīto failu sarakstu</translation>
+        <translation>Notīrīt nesen mainīto datņu sarakstu</translation>
     </message>
     <message>
         <location filename="../../fp.ui" line="910"/>
@@ -524,7 +524,7 @@
         <location filename="../../fp.ui" line="1002"/>
         <location filename="../../fp.ui" line="1005"/>
         <source>Save All Files</source>
-        <translation>Saglabāt visus failus</translation>
+        <translation>Saglabāt visas datnes</translation>
     </message>
     <message>
         <location filename="../../fp.ui" line="1010"/>
@@ -633,12 +633,12 @@
     <message>
         <location filename="../../fp.ui" line="829"/>
         <source>&amp;Copy File Name</source>
-        <translation>&amp;Kopēt faila nosaukumu</translation>
+        <translation>&amp;Kopēt datnes nosaukumu</translation>
     </message>
     <message>
         <location filename="../../fp.ui" line="834"/>
         <source>Copy File &amp;Path</source>
-        <translation>Kopēt faila ce&amp;ļu</translation>
+        <translation>Kopēt datnes ce&amp;ļu</translation>
     </message>
     <message>
         <location filename="../../fp.ui" line="845"/>
@@ -773,7 +773,7 @@
     <message>
         <location filename="../../fpwin.cpp" line="2076"/>
         <source>Script File</source>
-        <translation>Skripta fails</translation>
+        <translation>Skripta datne</translation>
     </message>
     <message>
         <location filename="../../fpwin.cpp" line="996"/>
@@ -784,7 +784,7 @@
         <location filename="../../fpwin.cpp" line="833"/>
         <location filename="../../fpwin.cpp" line="4606"/>
         <source>Position:</source>
-        <translation>Pozīcija:</translation>
+        <translation>Novietojums:</translation>
     </message>
     <message>
         <location filename="../../fpwin.cpp" line="881"/>
@@ -798,7 +798,7 @@
         <location filename="../../fpwin.cpp" line="2751"/>
         <location filename="../../fpwin.cpp" line="5997"/>
         <source>The file does not exist.</source>
-        <translation>Fails nepastāv.</translation>
+        <translation>Datne nepastāv.</translation>
     </message>
     <message>
         <location filename="../../fpwin.cpp" line="1740"/>
@@ -828,22 +828,22 @@
     <message>
         <location filename="../../fpwin.cpp" line="2708"/>
         <source>FeatherPad does not open files larger than 100 MiB.</source>
-        <translation>FeatherPad neatver failus, kas lielāki par 100 MiB.</translation>
+        <translation>FeatherPad neatver datnes, kas lielāki par 100 MiB.</translation>
     </message>
     <message>
         <location filename="../../fpwin.cpp" line="2716"/>
         <source>Non-text file(s) not opened!</source>
-        <translation>Faili, kas nav teksta faili, netika atvērti!</translation>
+        <translation>Datnes, kas nav teksta datnes, netika atvērtas!</translation>
     </message>
     <message>
         <location filename="../../fpwin.cpp" line="2717"/>
         <source>See Preferences → Files → Do not permit opening of non-text files</source>
-        <translation>Skatiet Iestatījumi → Faili → Neļaut atvērt failus, kas nav teksta faili</translation>
+        <translation>Skatiet Iestatījumi → Datnes → Neļaut atvērt datnes, kas nav teksta datnes</translation>
     </message>
     <message>
         <location filename="../../fpwin.cpp" line="2726"/>
         <source>Some file(s) could not be opened!</source>
-        <translation>Dažus failus neizdevās atvērt!</translation>
+        <translation>Dažas datnes neizdevās atvērt!</translation>
     </message>
     <message>
         <location filename="../../fpwin.cpp" line="2727"/>
@@ -853,12 +853,12 @@
     <message>
         <location filename="../../fpwin.cpp" line="2737"/>
         <source>Uneditable file(s)!</source>
-        <translation>Nerediģējami faili!</translation>
+        <translation>Nerediģējamas datnes!</translation>
     </message>
     <message>
         <location filename="../../fpwin.cpp" line="2738"/>
         <source>Non-text files or files with huge lines cannot be edited.</source>
-        <translation>Failus, kas nav teksta faili, vai failus ar ļoti garām rindām nevar rediģēt.</translation>
+        <translation>Datnes, kas nav teksta datnes, vai datnes ar ļoti garām rindām nevar rediģēt.</translation>
     </message>
     <message>
         <location filename="../../fpwin.cpp" line="2811"/>
@@ -868,7 +868,7 @@
     <message>
         <location filename="../../fpwin.cpp" line="2892"/>
         <source>Open file...</source>
-        <translation>Atvērt failu...</translation>
+        <translation>Atvērt datni...</translation>
     </message>
     <message>
         <location filename="../../fpwin.cpp" line="3127"/>
@@ -952,7 +952,7 @@
     <message>
         <location filename="../../fpwin.cpp" line="2707"/>
         <source>Huge file(s) not opened!</source>
-        <translation>Milzīgi faili netika atvērti!</translation>
+        <translation>Milzīgas datnes netika atvērtas!</translation>
     </message>
     <message>
         <location filename="../../fpwin.cpp" line="1989"/>
@@ -976,7 +976,7 @@
         <location filename="../../fpwin.cpp" line="3076"/>
         <location filename="../../fpwin.cpp" line="3098"/>
         <source>All Files</source>
-        <translation>Visi faili</translation>
+        <translation>Visas datnes</translation>
     </message>
     <message>
         <location filename="../../fpwin.cpp" line="3793"/>
@@ -997,7 +997,7 @@
         <location filename="../../fpwin.cpp" line="4066"/>
         <location filename="../../fpwin.cpp" line="4300"/>
         <source>This file has been modified elsewhere or in another way!</source>
-        <translation>Šis fails ir mainīts citur vai citā veidā!</translation>
+        <translation>Šī datne ir mainīta citur vai citā veidā!</translation>
     </message>
     <message>
         <location filename="../../fpwin.cpp" line="4067"/>
@@ -1076,7 +1076,7 @@
     <message>
         <location filename="../../fpwin.cpp" line="5810"/>
         <source>The Hunspell dictionary is not accompanied by an affix file.</source>
-        <translation>Hunspell vārdnīcai nav pievienota piedēkļu (affix) faila.</translation>
+        <translation>Hunspell vārdnīcai nav pievienota piedēkļu (affix) datnes.</translation>
     </message>
     <message>
         <location filename="../../fpwin.cpp" line="5833"/>
@@ -1100,7 +1100,7 @@
     <message>
         <location filename="../../fpwin.cpp" line="6231"/>
         <source>Some files cannot be saved!</source>
-        <translation>Dažus failus nevar saglabāt!</translation>
+        <translation>Dažas datnes nevar saglabāt!</translation>
     </message>
     <message>
         <location filename="../../fpwin.cpp" line="6271"/>
@@ -1342,7 +1342,7 @@ rīkjoslā parādās izvēlnes poga.</translation>
         <source>Double clicking on the title toggles the maximized state.
 The title also has a right click menu when a file is opened.</source>
         <translation>Dubultklikšķis uz virsraksta pārslēdz maksimizēto stāvokli.
-Kad fails ir atvērts, virsrakstam ir arī labā klikšķa izvēlne.</translation>
+Kad datne ir atvērta, virsrakstam ir arī labā klikšķa izvēlne.</translation>
     </message>
     <message>
         <location filename="../../prefDialog.ui" line="222"/>
@@ -1354,7 +1354,7 @@ Kad fails ir atvērts, virsrakstam ir arī labā klikšķa izvēlne.</translatio
         <source>Menubar accelerators are activated by Alt
 and may interfere with customized shortcuts.</source>
         <translation>Izvēļņu joslas paātrinātājtaustiņi tiek aktivizēti ar Alt
-un var traucēt pielāgotiem īsinājumtaustiņiem.</translation>
+un var traucēt pielāgotām saīsnēm.</translation>
     </message>
     <message>
         <location filename="../../prefDialog.ui" line="233"/>
@@ -1458,7 +1458,7 @@ current desktop, files will be opened in its tabs.
 However, some desktop environments may not
 report that they have multiple desktops.</source>
         <translation>Pēc noklusējuma, ja pašreizējā darba vietā ir FeatherPad logs,
-faili tiks atvērti tā cilnēs.
+datnes tiks atvērtas tā cilnēs.
 
 Taču dažas darbvirsmas vides var
 neziņot, ka tām ir vairākas darba vietas.</translation>
@@ -1474,15 +1474,15 @@ neziņot, ka tām ir vairākas darba vietas.</translation>
 desktop environment will be used instead of the Qt file dialog.
 
 Some desktop environments, like KDE and LXQt, provide files dialogs.</source>
-        <translation>Ja atzīmēts, Qt failu dialoglodziņa vietā tiks izmantots
-pašreizējās darbvirsmas vides nodrošinātais failu dialoglodziņš.
+        <translation>Ja atzīmēts, Qt datņu dialoglodziņa vietā tiks izmantots
+pašreizējās darbvirsmas vides nodrošinātais datņu dialoglodziņš.
 
-Dažas darbvirsmas vides, piemēram, KDE un LXQt, nodrošina failu dialoglodziņus.</translation>
+Dažas darbvirsmas vides, piemēram, KDE un LXQt, nodrošina datņu dialoglodziņus.</translation>
     </message>
     <message>
         <location filename="../../prefDialog.ui" line="412"/>
         <source>Native file dialog</source>
-        <translation>Sistēmas failu dialoglodziņš</translation>
+        <translation>Sistēmas datņu dialoglodziņš</translation>
     </message>
     <message>
         <location filename="../../prefDialog.ui" line="488"/>
@@ -1533,7 +1533,7 @@ un pilnās atbilstības.</translation>
     <message>
         <location filename="../../prefDialog.ui" line="608"/>
         <source>Never highlight syntax for files &gt; </source>
-        <translation>Nekad neizcelt sintaksi failiem &gt; </translation>
+        <translation>Nekad neizcelt sintaksi datnēm &gt; </translation>
     </message>
     <message>
         <location filename="../../prefDialog.ui" line="577"/>
@@ -1607,17 +1607,17 @@ kura pēdējā rinda nav tukša.</translation>
     <message>
         <location filename="../../prefDialog.ui" line="987"/>
         <source>Files</source>
-        <translation>Faili</translation>
+        <translation>Datnes</translation>
     </message>
     <message>
         <location filename="../../prefDialog.ui" line="993"/>
         <source>File Management</source>
-        <translation>Failu pārvaldība</translation>
+        <translation>Datņu pārvaldība</translation>
     </message>
     <message>
         <location filename="../../prefDialog.ui" line="1110"/>
         <source>Start with files of last window</source>
-        <translation>Sākt ar pēdējā loga failiem</translation>
+        <translation>Sākt ar pēdējā loga datnēm</translation>
     </message>
     <message>
         <location filename="../../prefDialog.ui" line="1152"/>
@@ -1636,8 +1636,8 @@ will be shown by a popup dialog.</source>
 argumentiem, piemēram, „xterm -hold”,
 lai procesu palaistu XTerm.
 
-Ja komanda atstāta tukša, fails
-tiks izpildīts tieši.
+Ja komanda atstāta tukša, datne
+tiks izpildīta tieši.
 
 Ja skripts netiek palaists termināļa
 emulatorā, izvade un kļūdu ziņojumi
@@ -1656,17 +1656,17 @@ tiks rādīti uznirstošā dialoglodziņā.</translation>
     <message>
         <location filename="../../prefDialog.ui" line="1068"/>
         <source>Show recentl&amp;y modified files</source>
-        <translation>Rādīt nesen &amp;mainītos failus</translation>
+        <translation>Rādīt nesen &amp;mainītās datnes</translation>
     </message>
     <message>
         <location filename="../../prefDialog.ui" line="1098"/>
         <source>Show recentl&amp;y opened files</source>
-        <translation>Rādīt nesen &amp;atvērtos failus</translation>
+        <translation>Rādīt nesen &amp;atvērtās datnes</translation>
     </message>
     <message>
         <location filename="../../prefDialog.ui" line="1197"/>
         <source>Save changes to opened files every:</source>
-        <translation>Saglabāt izmaiņas atvērtajos failos ik pēc:</translation>
+        <translation>Saglabāt izmaiņas atvērtajās datnēs ik pēc:</translation>
     </message>
     <message>
         <location filename="../../prefDialog.ui" line="1475"/>
@@ -1749,13 +1749,13 @@ executable, the file will be executed by clicking
 the Run button, that appears on the toolbar/filemenu
 when needed, or by its shortcut Ctrl+E. Then, the
 process could be killed by Ctrl+Alt+E.</source>
-        <translation>Tas attiecas tikai uz izpildāmiem failiem, kas rakstīti
+        <translation>Tas attiecas tikai uz izpildāmām datnēm, kas rakstīti
 skriptu valodās, piemēram, Shell un Python.
 
-Ja atzīmēts un atvērtais fails ir
-izpildāms, fails tiks izpildīts, noklikšķinot
+Ja atzīmēts un atvērtā datne ir
+izpildāma, datne tiks izpildīta, noklikšķinot
 uz pogas Palaist, kas vajadzības gadījumā parādās
-rīkjoslā/faila izvēlnē, vai ar tās īsinājumtaustiņu Ctrl+E.
+rīkjoslā/datnes izvēlnē, vai ar tās saīsņu Ctrl+E.
 Pēc tam procesu var nobeigt ar Ctrl+Alt+E.</translation>
     </message>
     <message>
@@ -1797,7 +1797,7 @@ is 10.
 
 Needs application restart to take effect.</source>
         <translation>Maksimālais FeatherPad rādīto nesen mainīto vai
-atvērto failu skaits. Noklusējums
+atvērto datņu skaits. Noklusējums
 ir 10.
 
 Lai stātos spēkā, jāpārstartē lietotne.</translation>
@@ -1853,7 +1853,7 @@ ja kursors atrodas teksta skatā?</translation>
 and should be alongside an affix file with the same
 name but ending with &quot;.aff&quot;.</source>
         <translation>Hunspell vārdnīcas nosaukums beidzas ar „.dic”,
-tai blakus jābūt piedēkļu failam ar tādu pašu
+tai blakus jābūt piedēkļu datnei ar tādu pašu
 nosaukumu, kas beidzas ar „.aff”.</translation>
     </message>
     <message>
@@ -1882,7 +1882,7 @@ pārbaude sāksies no dokumenta sākuma.</translation>
     <message>
         <location filename="../../prefDialog.ui" line="1008"/>
         <source>Number of recent files: </source>
-        <translation>Neseno failu skaits: </translation>
+        <translation>Neseno datņu skaits: </translation>
     </message>
     <message>
         <location filename="../../prefDialog.ui" line="1107"/>
@@ -1893,7 +1893,7 @@ pārbaude sāksies no dokumenta sākuma.</translation>
         <location filename="../../prefDialog.ui" line="1194"/>
         <location filename="../../prefDialog.ui" line="1204"/>
         <source>Only for files that exist and can be saved.</source>
-        <translation>Tikai failiem, kas pastāv un ko var saglabāt.</translation>
+        <translation>Tikai datnēm, kas pastāv un ko var saglabāt.</translation>
     </message>
     <message>
         <location filename="../../prefDialog.ui" line="1207"/>
@@ -1909,16 +1909,16 @@ This can be useful under certain circumstances,
 e.g. for changing the time stamp or removing the
 trailing spaces of a text file.</source>
         <translation>Ja atzīmēts, pogu/izvēlnes vienumu Saglabāt var izmantot
-arī tad, ja atvērtais fails nav mainīts.
+arī tad, ja atvērtā datne nav mainīta.
 
 Tas var noderēt noteiktos apstākļos,
 piemēram, lai mainītu laikspiedolu vai noņemtu
-teksta faila beigu atstarpes.</translation>
+teksta datnes beigu atstarpes.</translation>
     </message>
     <message>
         <location filename="../../prefDialog.ui" line="1246"/>
         <source>Allow saving unmodified files</source>
-        <translation>Atļaut saglabāt nemainītus failus</translation>
+        <translation>Atļaut saglabāt nemainītas datnes</translation>
     </message>
     <message>
         <location filename="../../prefDialog.ui" line="1253"/>
@@ -1928,24 +1928,24 @@ teksta faila beigu atstarpes.</translation>
     <message>
         <location filename="../../prefDialog.ui" line="1256"/>
         <source>Do not permit opening of non-text files</source>
-        <translation>Neļaut atvērt failus, kas nav teksta faili</translation>
+        <translation>Neļaut atvērt datnes, kas nav teksta datnes</translation>
     </message>
     <message>
         <location filename="../../prefDialog.ui" line="1263"/>
         <source>By default, when files are copied, they will
 be opened if they are pasted into FeatherPad.</source>
-        <translation>Pēc noklusējuma nokopēti faili tiks atvērti,
+        <translation>Pēc noklusējuma nokopētas datnes tiks atvērtas,
 ja tos ielīmē FeatherPad.</translation>
     </message>
     <message>
         <location filename="../../prefDialog.ui" line="1267"/>
         <source>Paste paths instead of files</source>
-        <translation>Ielīmēt ceļus, nevis failus</translation>
+        <translation>Ielīmēt ceļus, nevis datnes</translation>
     </message>
     <message>
         <location filename="../../prefDialog.ui" line="1294"/>
         <source>Shortcuts</source>
-        <translation>Īsinājumtaustiņi</translation>
+        <translation>Saīsnes</translation>
     </message>
     <message>
         <location filename="../../prefDialog.ui" line="1316"/>
@@ -1955,12 +1955,12 @@ ja tos ielīmē FeatherPad.</translation>
     <message>
         <location filename="../../prefDialog.ui" line="1321"/>
         <source>Shortcut</source>
-        <translation>Īsinājumtaustiņš</translation>
+        <translation>Saīsne</translation>
     </message>
     <message>
         <location filename="../../prefDialog.ui" line="1329"/>
         <source>Restore default shortcuts.</source>
-        <translation>Atjaunot noklusējuma īsinājumtaustiņus.</translation>
+        <translation>Atjaunot noklusējuma saīsnes.</translation>
     </message>
     <message>
         <location filename="../../prefDialog.ui" line="1332"/>
@@ -2014,7 +2014,7 @@ ja tos ielīmē FeatherPad.</translation>
         <location filename="../../pref.cpp" line="113"/>
         <source>Press a modifier key to clear a shortcut
 in the editing mode.</source>
-        <translation>Lai rediģēšanas režīmā notīrītu īsinājumtaustiņu,
+        <translation>Lai rediģēšanas režīmā notīrītu saīsni,
 nospiediet modificētājtaustiņu.</translation>
     </message>
     <message>
@@ -2026,19 +2026,19 @@ nospiediet modificētājtaustiņu.</translation>
         <location filename="../../pref.cpp" line="355"/>
         <location filename="../../pref.cpp" line="1498"/>
         <source>files</source>
-        <translation>faili</translation>
+        <translation>datnes</translation>
     </message>
     <message>
         <location filename="../../pref.cpp" line="355"/>
         <location filename="../../pref.cpp" line="1498"/>
         <source>file</source>
-        <translation>fails</translation>
+        <translation>datne</translation>
     </message>
     <message>
         <location filename="../../pref.cpp" line="422"/>
         <location filename="../../pref.cpp" line="1617"/>
         <source>Warning: Ambiguous shortcut detected!</source>
-        <translation>Brīdinājums: atrasts neviennozīmīgs īsinājumtaustiņš!</translation>
+        <translation>Brīdinājums: atrasta neviennozīmīga saīsne!</translation>
     </message>
     <message>
         <location filename="../../pref.cpp" line="455"/>
@@ -2118,12 +2118,12 @@ nospiediet modificētājtaustiņu.</translation>
     <message>
         <location filename="../../pref.cpp" line="1600"/>
         <source>The typed shortcut was reserved.</source>
-        <translation>Ievadītais īsinājumtaustiņš ir rezervēts.</translation>
+        <translation>Ievadītā saīsne ir rezervēta.</translation>
     </message>
     <message>
         <location filename="../../pref.cpp" line="1804"/>
         <source>Hunspell Dictionary Files</source>
-        <translation>Hunspell vārdnīcu faili</translation>
+        <translation>Hunspell vārdnīcu datnes</translation>
     </message>
     <message>
         <location filename="../../pref.cpp" line="523"/>
@@ -2222,7 +2222,7 @@ nospiediet modificētājtaustiņu.</translation>
         <source>By default, all files that are opened in all
 windows will be included in the saved session.</source>
         <translation>Pēc noklusējuma saglabātajā sesijā tiks iekļauti
-visi visos logos atvērtie faili.</translation>
+visi visos logos atvērtās datnes.</translation>
     </message>
     <message>
         <location filename="../../sessionDialog.ui" line="175"/>
@@ -2278,17 +2278,17 @@ visi visos logos atvērtie faili.</translation>
     <message>
         <location filename="../../session.cpp" line="183"/>
         <source>Nothing saved.&lt;br&gt;No file was opened.</source>
-        <translation>Nekas netika saglabāts.&lt;br&gt;Neviens fails nebija atvērts.</translation>
+        <translation>Nekas netika saglabāts.&lt;br&gt;Neviena datne nebija atvērta.</translation>
     </message>
     <message>
         <location filename="../../session.cpp" line="281"/>
         <source>No file exists or can be opened.</source>
-        <translation>Neviens fails nepastāv vai nav atverams.</translation>
+        <translation>Neviena datne nepastāv vai nav atverama.</translation>
     </message>
     <message>
         <location filename="../../session.cpp" line="283"/>
         <source>Not all files exist or can be opened.</source>
-        <translation>Ne visi faili pastāv vai ir atverami.</translation>
+        <translation>Ne visas datnes pastāv vai ir atveramas.</translation>
     </message>
     <message>
         <location filename="../../session.cpp" line="318"/>
