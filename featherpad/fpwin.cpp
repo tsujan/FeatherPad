@@ -6432,10 +6432,10 @@ void FPwin::stealFocus (QWidget *w)
 #endif
 
     raise();
-    /* WARNING: Under Wayland, this warning is shown by qtwayland -> qwaylandwindow.cpp
-                -> QWaylandWindow::requestActivateWindow():
-                "Wayland does not support QWindow::requestActivate()" */
-    if (!static_cast<FPsingleton*>(qApp)->isWayland() || qApp->activeWindow() != nullptr)
+    /* NOTE: Under Wayland, an XDG activation token will be requested from the compositor
+             if QGuiApplication::focusWindow() exists. See Qt -> "qwaylandxdgshell.cpp" ->
+             "QWaylandXdgSurface::requestActivate()". */
+    if (!static_cast<FPsingleton*>(qApp)->isWayland() || qApp->focusWindow() != nullptr)
     {
         w->activateWindow();
         QTimer::singleShot (0, w, [w]() {
