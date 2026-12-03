@@ -828,7 +828,7 @@
     <message>
         <location filename="../../fpwin.cpp" line="2708"/>
         <source>FeatherPad does not open files larger than 100 MiB.</source>
-        <translation>FeatherPad neatver datnes, kas lielāki par 100 MiB.</translation>
+        <translation>FeatherPad neatver datnes, kas lielākas par 100 MiB.</translation>
     </message>
     <message>
         <location filename="../../fpwin.cpp" line="2716"/>
@@ -1076,7 +1076,7 @@
     <message>
         <location filename="../../fpwin.cpp" line="5810"/>
         <source>The Hunspell dictionary is not accompanied by an affix file.</source>
-        <translation>Hunspell vārdnīcai nav pievienota piedēkļu (affix) datnes.</translation>
+        <translation>Hunspell vārdnīcai nav pievienota piedēkļu (affix) datne.</translation>
     </message>
     <message>
         <location filename="../../fpwin.cpp" line="5833"/>
