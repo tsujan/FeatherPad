@@ -6432,9 +6432,11 @@ void FPwin::stealFocus (QWidget *w)
 #endif
 
     raise();
-    /* NOTE: Under Wayland, an XDG activation token will be requested from the compositor
-             if QGuiApplication::focusWindow() exists. See Qt -> "qwaylandxdgshell.cpp" ->
-             "QWaylandXdgSurface::requestActivate()". */
+    /* NOTE: On Wayland, an XDG activation token will be requested from the compositor if
+             "QGuiApplication::focusWindow()" and QWaylandDisplay::lastInputDevice() exist.
+             For the latter, a pointer, keyboard or touch interaction is required. See Qt ->
+             "qwaylandxdgshell.cpp" -> "QWaylandXdgSurface::requestActivate()", and also
+             how "QWaylandDisplay::setLastInputDevice()" is used in "qwaylandinputdevice.cpp". */
     if (!static_cast<FPsingleton*>(qApp)->isWayland() || qApp->focusWindow() != nullptr)
     {
         w->activateWindow();
@@ -6447,7 +6449,7 @@ void FPwin::stealFocus (QWidget *w)
     {
         /* This is the only way to demand attention under Wayland,
            although Wayland WMs may ignore it. */
-        QApplication::alert(w);
+        QApplication::alert (w);
     }
 }
 /*************************/
