@@ -63,7 +63,7 @@
     <message>
         <location filename="../../fp.ui" line="219"/>
         <source>&amp;Options</source>
-        <translation>&amp;Valg</translation>
+        <translation>&amp;Alternativer</translation>
     </message>
     <message>
         <location filename="../../fpwin.cpp" line="2989"/>
@@ -2192,7 +2192,7 @@ i redigeringsmoduset.</translation>
     <message>
         <location filename="../../sessionDialog.ui" line="81"/>
         <source>Open the selected session(s).</source>
-        <translation>Åpne den valgte økten.</translation>
+        <translation>Åpne valgte økt(er).</translation>
     </message>
     <message>
         <location filename="../../sessionDialog.ui" line="84"/>
