@@ -257,10 +257,10 @@ Meta+Home             Scroll such that text cursor is put at the top of view
 
 Moving text cursor:
 ********************
-Home                Go to to the line start plus the indentation
-End                 Go to to the line end
-Ctrl+Home           Go to to the text start
-Ctrl+End            Go to to the text end
+Home                Go to the line start plus the indentation
+End                 Go to the line end
+Ctrl+Home           Go to the text start
+Ctrl+End            Go to the text end
 Right/Left          Move text cursor one character to the right/left
 Ctrl+Right/Left     Move text cursor one word to the right/left
 Up/Down             Go to the same position in the previous/next wrapped line
