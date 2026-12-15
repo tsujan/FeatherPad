@@ -1229,7 +1229,7 @@
     <message>
         <location filename="../../fontDialog.ui" line="126"/>
         <source>Italic</source>
-        <translation>Kursīvs</translation>
+        <translation>Slīpraksts</translation>
     </message>
     <message>
         <location filename="../../fontDialog.ui" line="149"/>
