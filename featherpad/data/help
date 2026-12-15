@@ -253,7 +253,7 @@ Alt+Mouse Wheel       If mouse cursor is inside view, scroll horizontally when h
                       scrollbar is visible (which may happen when wrapping is disabled)
 Ctrl+Up/Down          Scroll up/down by one wrapped line without moving text cursor
 Ctrl+PageUp/PageDown  Scroll up/down by one page without moving text cursor
-Meta+Home             Scroll such that text cursor is put at the top of view
+Meta+Home             Scroll such that the current (wrapped) line is put at the top of view
 
 Moving text cursor:
 ********************

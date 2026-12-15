@@ -564,6 +564,27 @@ void TextEdit::keyPressEvent (QKeyEvent *event)
         return;
     }
 
+    if (event->key() == Qt::Key_Home && event->modifiers() == Qt::MetaModifier)
+    {
+        /* Scroll such that the current (wrapped) line is put at the top of the view. */
+        if (QScrollBar *vbar = verticalScrollBar())
+        {
+            int pos;
+            if (!colSel_.isEmpty())
+                pos = colSel_.first().cursor.selectionStart();
+            else
+                pos = textCursor().selectionStart();
+            QTextBlock block = document()->findBlock (pos);
+            if (block.isValid())
+            {
+                QTextLine line = block.layout()->lineForTextPosition(pos - block.position());
+                vbar->setValue (block.firstLineNumber() + line.lineNumber());
+                event->accept();
+                return;
+            }
+        }
+    }
+
     if (isReadOnly())
     {
         QPlainTextEdit::keyPressEvent (event);
@@ -1340,26 +1361,7 @@ void TextEdit::keyPressEvent (QKeyEvent *event)
     else if (event->key() == Qt::Key_Home)
     {
         mousePressed_ = false; // to remove column highlighting
-        if (event->modifiers() == Qt::MetaModifier)
-        { // scroll such that the cursor is put at the top of the view
-            if (QScrollBar *vbar = verticalScrollBar())
-            {
-                int pos;
-                if (!colSel_.isEmpty())
-                    pos = colSel_.first().cursor.selectionStart();
-                else
-                    pos = textCursor().selectionStart();
-                QTextBlock block = document()->findBlock (pos);
-                if (block.isValid())
-                {
-                    QTextLine line = block.layout()->lineForTextPosition(pos - block.position());
-                    vbar->setValue (block.firstLineNumber() + line.lineNumber());
-                    event->accept();
-                    return;
-                }
-            }
-        }
-        else if (!(event->modifiers() & Qt::ControlModifier))
+        if (!(event->modifiers() & Qt::ControlModifier))
         { // Qt's default behavior isn't acceptable
             QTextCursor cur = textCursor();
             int p = cur.positionInBlock();
