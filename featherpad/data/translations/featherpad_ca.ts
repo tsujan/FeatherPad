@@ -768,7 +768,7 @@
     <message>
         <location filename="../../fpwin.cpp" line="1969"/>
         <source>Another process is running in this tab!</source>
-        <translation>S&apos;està executant un altre procés en aquesta pestanya!</translation>
+        <translation>S&apos;executa un altre procés en aquesta pestanya!</translation>
     </message>
     <message>
         <location filename="../../fpwin.cpp" line="2076"/>
@@ -892,7 +892,7 @@
     <message>
         <location filename="../../fpwin.cpp" line="3519"/>
         <source>Waiting for authentication...</source>
-        <translation>S&apos;està esperant l&apos;autenticació...</translation>
+        <translation>S&apos;espera l&apos;autenticació...</translation>
     </message>
     <message>
         <location filename="../../fpwin.cpp" line="3638"/>
@@ -960,7 +960,7 @@
     <message>
         <location filename="../../fpwin.cpp" line="1989"/>
         <source>Cannot start process!</source>
-        <translation type="unfinished"></translation>
+        <translation>No es pot iniciar el procés!</translation>
     </message>
     <message>
         <location filename="../../fpwin.cpp" line="2758"/>
