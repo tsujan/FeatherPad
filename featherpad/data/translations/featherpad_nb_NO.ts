@@ -957,7 +957,7 @@
     <message>
         <location filename="../../fpwin.cpp" line="1989"/>
         <source>Cannot start process!</source>
-        <translation type="unfinished"></translation>
+        <translation>Kan ikke starte prosess!</translation>
     </message>
     <message>
         <location filename="../../fpwin.cpp" line="2758"/>
@@ -1513,7 +1513,7 @@ mens man skriver, under de rette omstendigheter.</translation>
     <message>
         <location filename="../../prefDialog.ui" line="527"/>
         <source>Replace triple periods and double hyphens while typing</source>
-        <translation>Erstatt triple punktum og doble bindestreker mens man skriver</translation>
+        <translation>Erstatt trippel punktum og doble bindestreker ved skriving</translation>
     </message>
     <message>
         <location filename="../../prefDialog.ui" line="541"/>
