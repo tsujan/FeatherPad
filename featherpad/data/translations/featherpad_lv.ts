@@ -1755,7 +1755,7 @@ skriptu valodās, piemēram, Shell un Python.
 Ja atzīmēts un atvērtā datne ir
 izpildāma, datne tiks izpildīta, noklikšķinot
 uz pogas Palaist, kas vajadzības gadījumā parādās
-rīkjoslā/datnes izvēlnē, vai ar tās saīsņu Ctrl+E.
+rīkjoslā/datnes izvēlnē, vai ar tās saīsni Ctrl+E.
 Pēc tam procesu var nobeigt ar Ctrl+Alt+E.</translation>
     </message>
     <message>
